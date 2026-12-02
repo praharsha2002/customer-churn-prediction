@@ -11,7 +11,7 @@
 | Value ranges | No negatives; tenure 0–72 months; MonthlyCharges ~$18–$119 | No action | All values plausible |
 | SeniorCitizen format | 0/1 while other binary columns use Yes/No | Mapped to Yes/No | Consistent formats prevent errors |
 | "No internet/phone service" values | Present in service columns | Kept for now | Decide during feature engineering (CW-4) |
-| Consistency check | TotalCharges vs tenure × MonthlyCharges: r = 0.9998 | No action | Values are consistent |
+| Consistency check | TotalCharges vs tenure × MonthlyCharges: r = 0.9996 | No action | Values are consistent |
 | Column names | Mixed styles (customerID, TotalCharges) | Renamed to snake_case | Python convention; fewer typos |
 
 **Automated checks:** unique IDs, no missing totals, no negative values, valid Yes/No values. The script stops if any check fails.
