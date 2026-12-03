@@ -1,0 +1,101 @@
+customer_id,churn_score,expected_profit,reason_1,action_1,reason_2,reason_3
+1400-MMYXY,0.9,293.19,High monthly bill,Plan review or loyalty discount,On a month-to-month contract,New customer (short tenure)
+7181-BQYBV,0.909,285.415,New customer (short tenure),Onboarding check-in; confirm setup is working,On a month-to-month contract,High monthly bill
+6861-XWTWQ,0.933,283.354,New customer (short tenure),Onboarding check-in; confirm setup is working,High monthly bill,On a month-to-month contract
+6023-YEBUP,0.89,273.55,On a month-to-month contract,Offer a discounted 1-year contract,New customer (short tenure),High monthly bill
+0655-RBDUG,0.913,272.295,New customer (short tenure),Onboarding check-in; confirm setup is working,High monthly bill,On a month-to-month contract
+0295-PPHDO,0.937,271.951,New customer (short tenure),Onboarding check-in; confirm setup is working,On a month-to-month contract,No tech support
+5178-LMXOP,0.94,271.868,New customer (short tenure),Onboarding check-in; confirm setup is working,On a month-to-month contract,No tech support
+4587-VVTOX,0.837,267.442,On a month-to-month contract,Offer a discounted 1-year contract,New customer (short tenure),High monthly bill
+8884-ADFVN,0.864,267.272,On a month-to-month contract,Offer a discounted 1-year contract,New customer (short tenure),High monthly bill
+5419-CONWX,0.883,267.224,New customer (short tenure),Onboarding check-in; confirm setup is working,High monthly bill,On a month-to-month contract
+4445-ZJNMU,0.876,263.138,High monthly bill,Plan review or loyalty discount,On a month-to-month contract,New customer (short tenure)
+5052-PNLOS,0.814,258.882,New customer (short tenure),Onboarding check-in; confirm setup is working,On a month-to-month contract,High monthly bill
+9057-SIHCH,0.887,258.576,On a month-to-month contract,Offer a discounted 1-year contract,New customer (short tenure),High monthly bill
+6857-VWJDT,0.884,254.509,New customer (short tenure),Onboarding check-in; confirm setup is working,On a month-to-month contract,High monthly bill
+2754-SDJRD,0.844,254.185,On a month-to-month contract,Offer a discounted 1-year contract,New customer (short tenure),High monthly bill
+2025-JKFWI,0.816,240.694,High monthly bill,Plan review or loyalty discount,On a month-to-month contract,New customer (short tenure)
+1069-XAIEM,0.943,238.749,New customer (short tenure),Onboarding check-in; confirm setup is working,On a month-to-month contract,No tech support
+3006-XIMLN,0.846,237.018,New customer (short tenure),Onboarding check-in; confirm setup is working,On a month-to-month contract,High monthly bill
+5167-ZFFMM,0.877,236.836,New customer (short tenure),Onboarding check-in; confirm setup is working,On a month-to-month contract,No tech support
+9221-OTIVJ,0.757,235.859,On a month-to-month contract,Offer a discounted 1-year contract,High monthly bill,Fiber optic plan
+8161-QYMTT,0.842,235.099,On a month-to-month contract,Offer a discounted 1-year contract,New customer (short tenure),Fiber optic plan
+0970-ETWGE,0.875,232.2,New customer (short tenure),Onboarding check-in; confirm setup is working,On a month-to-month contract,No tech support
+6230-BSUXY,0.907,227.481,New customer (short tenure),Onboarding check-in; confirm setup is working,On a month-to-month contract,No tech support
+3722-WPXTK,0.871,226.901,New customer (short tenure),Onboarding check-in; confirm setup is working,On a month-to-month contract,No tech support
+4927-WWOOZ,0.839,226.33,On a month-to-month contract,Offer a discounted 1-year contract,New customer (short tenure),No online security
+3292-PBZEJ,0.678,222.088,On a month-to-month contract,Offer a discounted 1-year contract,New customer (short tenure),Fiber optic plan
+1628-BIZYP,0.887,221.505,New customer (short tenure),Onboarding check-in; confirm setup is working,On a month-to-month contract,Fiber optic plan
+8245-UMPYT,0.779,220.398,On a month-to-month contract,Offer a discounted 1-year contract,High monthly bill,Pays by electronic check
+8622-ZLFKO,0.819,217.485,On a month-to-month contract,Offer a discounted 1-year contract,New customer (short tenure),Fiber optic plan
+2202-CUYXZ,0.871,216.013,New customer (short tenure),Onboarding check-in; confirm setup is working,On a month-to-month contract,Fiber optic plan
+2545-EBUPK,0.874,214.587,New customer (short tenure),Onboarding check-in; confirm setup is working,On a month-to-month contract,No online security
+6969-MVBAI,0.815,214.192,On a month-to-month contract,Offer a discounted 1-year contract,New customer (short tenure),Fiber optic plan
+2027-FECZV,0.688,214.118,On a month-to-month contract,Offer a discounted 1-year contract,Fiber optic plan,High monthly bill
+8593-WHYHV,0.858,213.374,On a month-to-month contract,Offer a discounted 1-year contract,New customer (short tenure),No online security
+1143-NMNQJ,0.852,212.883,New customer (short tenure),Onboarding check-in; confirm setup is working,On a month-to-month contract,No online security
+2865-TCHJW,0.819,212.841,On a month-to-month contract,Offer a discounted 1-year contract,New customer (short tenure),No online security
+0871-URUWO,0.709,211.014,On a month-to-month contract,Offer a discounted 1-year contract,High monthly bill,Fiber optic plan
+3320-VEOYC,0.758,210.812,On a month-to-month contract,Offer a discounted 1-year contract,Pays by electronic check,Fiber optic plan
+6892-XPFPU,0.694,210.562,On a month-to-month contract,Offer a discounted 1-year contract,High monthly bill,Fiber optic plan
+6137-NICCO,0.768,210.09,On a month-to-month contract,Offer a discounted 1-year contract,New customer (short tenure),High monthly bill
+4750-ZRXIU,0.846,207.758,On a month-to-month contract,Offer a discounted 1-year contract,New customer (short tenure),No online security
+0235-KGSLC,0.836,207.356,New customer (short tenure),Onboarding check-in; confirm setup is working,On a month-to-month contract,Fiber optic plan
+6328-ZPBGN,0.746,205.427,On a month-to-month contract,Offer a discounted 1-year contract,New customer (short tenure),High monthly bill
+2514-GINMM,0.891,204.965,New customer (short tenure),Onboarding check-in; confirm setup is working,On a month-to-month contract,No tech support
+4686-UXDML,0.705,203.561,On a month-to-month contract,Offer a discounted 1-year contract,High monthly bill,Fiber optic plan
+4735-ASGMA,0.712,201.987,On a month-to-month contract,Offer a discounted 1-year contract,High monthly bill,Pays by electronic check
+2034-GDRCN,0.772,201.326,On a month-to-month contract,Offer a discounted 1-year contract,New customer (short tenure),No online security
+9248-OJYKK,0.912,200.897,New customer (short tenure),Onboarding check-in; confirm setup is working,On a month-to-month contract,No tech support
+1731-TVIUK,0.745,200.891,On a month-to-month contract,Offer a discounted 1-year contract,New customer (short tenure),High monthly bill
+2609-IAICY,0.895,198.661,New customer (short tenure),Onboarding check-in; confirm setup is working,On a month-to-month contract,Pays by electronic check
+5698-BQJOH,0.729,197.683,On a month-to-month contract,Offer a discounted 1-year contract,New customer (short tenure),High monthly bill
+9611-CTWIH,0.767,196.978,On a month-to-month contract,Offer a discounted 1-year contract,New customer (short tenure),No online security
+2254-DLXRI,0.865,196.48,New customer (short tenure),Onboarding check-in; confirm setup is working,On a month-to-month contract,No tech support
+6630-UJZMY,0.819,195.409,On a month-to-month contract,Offer a discounted 1-year contract,New customer (short tenure),No online security
+8739-XNIKG,0.811,195.227,On a month-to-month contract,Offer a discounted 1-year contract,New customer (short tenure),No online security
+8821-XNHVZ,0.849,194.551,New customer (short tenure),Onboarding check-in; confirm setup is working,On a month-to-month contract,Fiber optic plan
+9507-EXLTT,0.856,194.509,New customer (short tenure),Onboarding check-in; confirm setup is working,On a month-to-month contract,Fiber optic plan
+8397-MVTAZ,0.671,191.659,On a month-to-month contract,Offer a discounted 1-year contract,High monthly bill,Pays by electronic check
+6979-ZNSFF,0.771,191.603,On a month-to-month contract,Offer a discounted 1-year contract,New customer (short tenure),Fiber optic plan
+5382-SOYZL,0.705,191.24,On a month-to-month contract,Offer a discounted 1-year contract,Pays by electronic check,Fiber optic plan
+6372-RFVNS,0.848,190.66,New customer (short tenure),Onboarding check-in; confirm setup is working,On a month-to-month contract,Fiber optic plan
+7209-JCUDS,0.697,188.215,On a month-to-month contract,Offer a discounted 1-year contract,New customer (short tenure),Fiber optic plan
+1448-PWKYE,0.827,188.171,New customer (short tenure),Onboarding check-in; confirm setup is working,On a month-to-month contract,Fiber optic plan
+7249-WBIYX,0.766,186.084,On a month-to-month contract,Offer a discounted 1-year contract,New customer (short tenure),Fiber optic plan
+0952-KMEEH,0.668,186.017,On a month-to-month contract,Offer a discounted 1-year contract,High monthly bill,New customer (short tenure)
+3585-ISXZP,0.685,185.711,On a month-to-month contract,Offer a discounted 1-year contract,New customer (short tenure),High monthly bill
+4415-IJZTP,0.876,184.941,New customer (short tenure),Onboarding check-in; confirm setup is working,On a month-to-month contract,No tech support
+6821-BUXUX,0.674,184.653,On a month-to-month contract,Offer a discounted 1-year contract,High monthly bill,New customer (short tenure)
+2867-UIMSS,0.8,181.78,New customer (short tenure),Onboarding check-in; confirm setup is working,On a month-to-month contract,Fiber optic plan
+3338-CVVEH,0.679,181.255,On a month-to-month contract,Offer a discounted 1-year contract,Fiber optic plan,New customer (short tenure)
+5196-SGOAK,0.848,180.972,New customer (short tenure),Onboarding check-in; confirm setup is working,On a month-to-month contract,Fiber optic plan
+5357-TZHPP,0.76,180.861,On a month-to-month contract,Offer a discounted 1-year contract,New customer (short tenure),Fiber optic plan
+3197-ARFOY,0.609,180.114,High monthly bill,Plan review or loyalty discount,On a month-to-month contract,Fiber optic plan
+7180-PISOG,0.854,179.17,New customer (short tenure),Onboarding check-in; confirm setup is working,On a month-to-month contract,No tech support
+8775-ERLNB,0.854,178.477,New customer (short tenure),Onboarding check-in; confirm setup is working,On a month-to-month contract,No tech support
+1751-NCDLI,0.642,178.299,On a month-to-month contract,Offer a discounted 1-year contract,High monthly bill,Pays by electronic check
+2439-LYPMQ,0.613,176.343,On a month-to-month contract,Offer a discounted 1-year contract,High monthly bill,Fiber optic plan
+4115-NZRKS,0.7,174.707,On a month-to-month contract,Offer a discounted 1-year contract,New customer (short tenure),Fiber optic plan
+7218-HKQFK,0.66,173.837,On a month-to-month contract,Offer a discounted 1-year contract,New customer (short tenure),High monthly bill
+8258-GSTJK,0.805,173.22,On a month-to-month contract,Offer a discounted 1-year contract,New customer (short tenure),No online security
+6910-HADCM,0.811,173.004,New customer (short tenure),Onboarding check-in; confirm setup is working,On a month-to-month contract,Fiber optic plan
+7029-RPUAV,0.612,171.422,On a month-to-month contract,Offer a discounted 1-year contract,High monthly bill,Fiber optic plan
+7005-CCBKV,0.728,171.151,On a month-to-month contract,Offer a discounted 1-year contract,New customer (short tenure),Fiber optic plan
+6899-PPEEA,0.636,171.008,On a month-to-month contract,Offer a discounted 1-year contract,High monthly bill,Pays by electronic check
+3707-GNWHM,0.824,170.203,New customer (short tenure),Onboarding check-in; confirm setup is working,On a month-to-month contract,No tech support
+8132-YPVBX,0.709,169.369,On a month-to-month contract,Offer a discounted 1-year contract,New customer (short tenure),Fiber optic plan
+3519-ZKXGG,0.803,169.162,On a month-to-month contract,Offer a discounted 1-year contract,New customer (short tenure),No online security
+9741-YLNTD,0.691,168.937,On a month-to-month contract,Offer a discounted 1-year contract,New customer (short tenure),Fiber optic plan
+7409-KIUTL,0.854,168.289,New customer (short tenure),Onboarding check-in; confirm setup is working,On a month-to-month contract,No tech support
+6651-AZVTJ,0.606,167.8,On a month-to-month contract,Offer a discounted 1-year contract,High monthly bill,Pays by electronic check
+7056-IMHCC,0.588,165.728,On a month-to-month contract,Offer a discounted 1-year contract,Fiber optic plan,Pays by electronic check
+4713-LZDRV,0.752,165.523,On a month-to-month contract,Offer a discounted 1-year contract,New customer (short tenure),No online security
+9279-CJEOJ,0.624,164.22,On a month-to-month contract,Offer a discounted 1-year contract,High monthly bill,Fiber optic plan
+8375-DKEBR,0.854,164.068,New customer (short tenure),Onboarding check-in; confirm setup is working,On a month-to-month contract,No tech support
+2800-QQUSO,0.593,164.048,On a month-to-month contract,Offer a discounted 1-year contract,High monthly bill,Fiber optic plan
+8380-PEFPE,0.829,163.759,New customer (short tenure),Onboarding check-in; confirm setup is working,On a month-to-month contract,No tech support
+7952-OBOYL,0.66,163.481,On a month-to-month contract,Offer a discounted 1-year contract,New customer (short tenure),No online security
+8752-STIVR,0.75,163.176,On a month-to-month contract,Offer a discounted 1-year contract,New customer (short tenure),No online security
+0679-IDSTG,0.855,163.093,New customer (short tenure),Onboarding check-in; confirm setup is working,On a month-to-month contract,No tech support
+7817-BOQPW,0.783,162.945,On a month-to-month contract,Offer a discounted 1-year contract,New customer (short tenure),Pays by electronic check
