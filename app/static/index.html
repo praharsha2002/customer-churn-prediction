@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="ivory">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Retention | ConnectWave</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 32 32%27%3E%3Crect width=%2732%27 height=%2732%27 fill=%27%23000%27/%3E%3Cpath d=%27M5 20c4-8 7-8 11 0s7 8 11-4%27 fill=%27none%27 stroke=%27%23fff%27 stroke-width=%273%27/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Jost:wght@400;500;600;700&family=Cormorant+Garamond:wght@500;600;700&family=Archivo:wght@400;500;600;800&family=Bodoni+Moda:wght@500;600;700&family=Manrope:wght@400;500;600;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/static/themes.css">
+  <link rel="stylesheet" href="/static/styles.css">
+</head>
+<body>
+
+  <p class="promo">This month: up to $50 of offers per customer. Every call script is checked before you see it.</p>
+
+  <header class="topbar">
+    <a class="wordmark" href="#/"><span class="mark" aria-hidden="true"></span>ConnectWave<span class="sub">Retention</span></a>
+    <form class="search" id="search-form" role="search" autocomplete="off">
+      <label class="sr-only" for="search-input">Search customer ID</label>
+      <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5 21 21"/></svg>
+      <input id="search-input" placeholder="Search customer ID" maxlength="10" spellcheck="false">
+    </form>
+    <nav class="nav">
+      <a href="#/" id="nav-queue">Call queue</a>
+      <button type="button" id="open-policy">Policy help</button>
+    </nav>
+  </header>
+  <p class="search-error" id="search-error" role="alert"></p>
+
+  <!-- View 1: the call queue, browsed like a product grid -->
+  <main id="view-list" class="page">
+    <section class="hero">
+      <div class="hero-text">
+        <h1>This month's calls</h1>
+        <p>The customers most worth calling, ranked by what a call is worth.</p>
+      </div>
+      <dl class="hero-stats">
+        <div><dt>Customers</dt><dd id="stat-count">–</dd></div>
+        <div><dt>Value if all are called</dt><dd id="stat-value">–</dd></div>
+        <div><dt>Average chance of leaving</dt><dd id="stat-risk">–</dd></div>
+      </dl>
+    </section>
+    <p class="list-note" id="list-note">Loading the call queue…</p>
+
+    <div class="toolbar">
+      <div class="filters" id="filters" role="group" aria-label="Filter by main reason">
+        <button type="button" data-filter="all" aria-pressed="true">All</button>
+        <button type="button" data-filter="Month-to-month" aria-pressed="false">Month-to-month</button>
+        <button type="button" data-filter="New customer" aria-pressed="false">New customers</button>
+        <button type="button" data-filter="High monthly bill" aria-pressed="false">High bill</button>
+      </div>
+      <label class="sort">Sort by
+        <select id="sort">
+          <option value="value">Highest value</option>
+          <option value="risk">Highest risk</option>
+        </select>
+      </label>
+    </div>
+
+    <ul class="grid" id="grid"></ul>
+  </main>
+
+  <!-- View 2: one customer, laid out like a product page -->
+  <main id="view-customer" class="page" hidden>
+    <a class="back" href="#/">Back to call queue</a>
+
+    <div class="pdp">
+      <div class="pdp-visual" id="c-visual">
+        <div class="signal" aria-hidden="true"><span></span><span></span><span></span><span></span><span></span></div>
+        <p class="pdp-score"><span id="c-score"></span>chance of leaving</p>
+      </div>
+
+      <div class="pdp-info" aria-live="polite">
+        <h1 id="c-id"></h1>
+        <p class="pdp-value"><strong id="c-value"></strong> expected value of this call</p>
+        <p class="verdict" id="c-verdict"></p>
+
+        <ul class="facts" id="c-facts"></ul>
+
+        <section class="block">
+          <h2>Why they might leave</h2>
+          <ul class="reasons" id="c-reasons"></ul>
+        </section>
+
+        <section class="block">
+          <h2>Offers to make</h2>
+          <ul class="offers" id="c-offers"></ul>
+          <div class="budget">
+            <div class="budget-bar"><span id="c-budget-fill"></span></div>
+            <p id="c-budget-text"></p>
+          </div>
+        </section>
+
+        <button class="primary wide" id="write-script">Write call script</button>
+        <p class="fine">Claude writes the script using only these offers. Every script is checked against the call guidelines before you see it.</p>
+      </div>
+    </div>
+
+    <section class="script" id="script-section" hidden>
+      <div class="script-head">
+        <h2>Call script</h2>
+        <div class="script-actions">
+          <button class="secondary" id="copy-script">Copy script</button>
+          <button class="secondary" id="rewrite-script">Rewrite</button>
+        </div>
+      </div>
+      <p class="script-status" id="script-status"></p>
+      <div class="script-body" id="script-body"></div>
+    </section>
+  </main>
+
+  <!-- Policy help: slides in from the right, like a shopping bag -->
+  <div class="drawer" id="policy-drawer" hidden>
+    <div class="drawer-backdrop" data-close></div>
+    <aside class="drawer-panel" role="dialog" aria-modal="true" aria-labelledby="policy-title">
+      <div class="drawer-head">
+        <h2 id="policy-title">Policy help</h2>
+        <button type="button" class="close" data-close aria-label="Close policy help">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5l14 14M19 5 5 19"/></svg>
+        </button>
+      </div>
+      <form id="ask-form">
+        <label class="sr-only" for="ask-input">Your question</label>
+        <textarea id="ask-input" rows="3" maxlength="500" placeholder="Ask anything about retention policy"></textarea>
+        <button type="submit" class="primary wide" id="ask-button">Ask</button>
+      </form>
+      <div class="suggestions" id="suggestions">
+        <p>Try asking</p>
+        <button type="button">Who approves $80 of offers?</button>
+        <button type="button">A customer wants to cancel. What fee do they pay?</button>
+        <button type="button">Can I call someone we contacted 2 months ago?</button>
+      </div>
+      <ol class="answers" id="answers" aria-live="polite"></ol>
+    </aside>
+  </div>
+
+  <script src="/static/app.js"></script>
+</body>
+</html>

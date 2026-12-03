@@ -1,0 +1,115 @@
+/* Colour and font themes. To switch theme, change data-theme on the <html> tag in index.html.
+   Each theme only sets variables; styles.css uses them everywhere. */
+
+:root {
+  --page: 1320px;
+  --radius: 0px; --radius-lg: 0px; --radius-pill: 0px;
+  --display-weight: 700; --display-tracking: -.03em; --hero-size: 72px;
+}
+
+/* Default theme is set on <html data-theme="ivory"> in index.html. */
+
+/* 1. Atelier: black, red and white */
+[data-theme="atelier"] {
+  --bg: #ffffff; --text: #000000; --muted: #6b6b6b; --line: #e3e3e3; --tile: #f4f4f4;
+  --accent: #c8102e; --accent-dark: #a00d25; --on-accent: #ffffff;
+  --strong: #000000; --on-strong: #ffffff; --muted-strong: #bdbdbd;
+  --hero-bg: #c8102e; --on-hero: #ffffff; --hero-rule: rgba(255, 255, 255, .45); --hero-number: #ffffff;
+  --unlit: #d9d9d9; --unlit-strong: #2e2e2e;
+  --risk-high: #c8102e; --risk-mid: #000000; --risk-mid-strong: #ffffff; --risk-low: #9a9a9a; --risk-low-strong: #8a8a8a;
+  --danger: #c8102e;
+  --font: "Jost", system-ui, sans-serif; --display: "Jost", system-ui, sans-serif;
+}
+
+/* 2. Midnight & Gold: dark navy, ivory and gold, a luxury evening look */
+[data-theme="midnight"] {
+  --bg: #0c1524; --text: #f2ecdf; --muted: #93a0b5; --line: #23314a; --tile: #142139;
+  --accent: #d4af5a; --accent-dark: #e4c57f; --on-accent: #0c1524;
+  --strong: #060d19; --on-strong: #f2ecdf; --muted-strong: #93a0b5;
+  --hero-bg: #142139; --on-hero: #f2ecdf; --hero-rule: rgba(212, 175, 90, .45); --hero-number: #d4af5a;
+  --unlit: #26365a; --unlit-strong: #1a2740;
+  --risk-high: #f0715f; --risk-mid: #d4af5a; --risk-mid-strong: #d4af5a; --risk-low: #7f8ea6; --risk-low-strong: #7f8ea6;
+  --danger: #ff8b7b;
+  --font: "Jost", system-ui, sans-serif; --display: "Cormorant Garamond", Georgia, serif;
+  --display-weight: 600; --display-tracking: -.01em; --hero-size: 84px;
+}
+
+/* 3. Cobalt Studio: electric blue and hot pink on cool white, bold and modern */
+[data-theme="cobalt"] {
+  --bg: #f6f7fc; --text: #0b1340; --muted: #5a6385; --line: #dde1f0; --tile: #e8ecfa;
+  --accent: #2b4cff; --accent-dark: #1b37d6; --on-accent: #ffffff;
+  --strong: #0b1340; --on-strong: #ffffff; --muted-strong: #aab3dd;
+  --hero-bg: #2b4cff; --on-hero: #ffffff; --hero-rule: rgba(255, 255, 255, .4); --hero-number: #ffffff;
+  --unlit: #cdd4ee; --unlit-strong: #232d6b;
+  --risk-high: #ff2e6c; --risk-mid: #0b1340; --risk-mid-strong: #ffffff; --risk-low: #9aa3c4; --risk-low-strong: #7d86b0;
+  --danger: #e0245e;
+  --font: "Archivo", system-ui, sans-serif; --display: "Archivo", system-ui, sans-serif;
+  --display-weight: 800; --display-tracking: -.04em; --hero-size: 76px;
+  --radius: 6px; --radius-lg: 14px; --radius-pill: 999px;
+}
+
+/* 4. Plum Couture: deep plum, blush and magenta, a fashion-magazine look */
+[data-theme="plum"] {
+  --bg: #fdf5f6; --text: #2a0f24; --muted: #7c5a6e; --line: #eed7dd; --tile: #f6e5ea;
+  --accent: #a3195b; --accent-dark: #851349; --on-accent: #ffffff;
+  --strong: #3b1233; --on-strong: #fdf5f6; --muted-strong: #c9a9bd;
+  --hero-bg: #3b1233; --on-hero: #fdf5f6; --hero-rule: rgba(253, 245, 246, .35); --hero-number: #f3a6c8;
+  --unlit: #e8d0d8; --unlit-strong: #5a2a50;
+  --risk-high: #d6246e; --risk-mid: #3b1233; --risk-mid-strong: #fdf5f6; --risk-low: #b79aa8; --risk-low-strong: #a3869a;
+  --danger: #c0144c;
+  --font: "Jost", system-ui, sans-serif; --display: "Bodoni Moda", Didot, Georgia, serif;
+  --display-weight: 600; --display-tracking: -.02em; --hero-size: 78px;
+}
+
+/* 5. Deep Teal: calm teal and warm orange-red on misty white */
+[data-theme="ocean"] {
+  --bg: #f3f7f7; --text: #0a2e33; --muted: #557074; --line: #d3e3e2; --tile: #e3eeed;
+  --accent: #0f766e; --accent-dark: #0b5c56; --on-accent: #ffffff;
+  --strong: #0a2e33; --on-strong: #f3f7f7; --muted-strong: #9fc0bd;
+  --hero-bg: #0f766e; --on-hero: #ffffff; --hero-rule: rgba(255, 255, 255, .4); --hero-number: #ffffff;
+  --unlit: #c5dad8; --unlit-strong: #1f4a50;
+  --risk-high: #e4572e; --risk-mid: #0a2e33; --risk-mid-strong: #f3f7f7; --risk-low: #93acaf; --risk-low-strong: #7f9a9d;
+  --danger: #d1432a;
+  --font: "Manrope", system-ui, sans-serif; --display: "Manrope", system-ui, sans-serif;
+  --display-weight: 800; --display-tracking: -.035em; --hero-size: 70px;
+  --radius: 4px; --radius-lg: 10px; --radius-pill: 999px;
+}
+
+/* 2a. Emerald & Gold: deep emerald green, ivory and gold, with amber for risk */
+[data-theme="emerald"] {
+  --bg: #0d3328; --text: #f3efe4; --muted: #9db5aa; --line: #22503f; --tile: #134236;
+  --accent: #d4af5a; --accent-dark: #e4c57f; --on-accent: #0d3328;
+  --strong: #082419; --on-strong: #f3efe4; --muted-strong: #9db5aa;
+  --hero-bg: #134236; --on-hero: #f3efe4; --hero-rule: rgba(212, 175, 90, .45); --hero-number: #d4af5a;
+  --unlit: #2a5a4b; --unlit-strong: #173d31;
+  --risk-high: #f2a03d; --risk-mid: #e9dcb4; --risk-mid-strong: #e9dcb4; --risk-low: #8fae9f; --risk-low-strong: #8fae9f;
+  --danger: #f2a03d;
+  --font: "Jost", system-ui, sans-serif; --display: "Cormorant Garamond", Georgia, serif;
+  --display-weight: 600; --display-tracking: -.01em; --hero-size: 84px;
+}
+
+/* 2b. Sapphire & Gold: rich royal blue, ivory and gold, with amber for risk */
+[data-theme="sapphire"] {
+  --bg: #16296b; --text: #f4f0e6; --muted: #a9b4d8; --line: #2b4088; --tile: #1d3480;
+  --accent: #d9b864; --accent-dark: #e8cd88; --on-accent: #16296b;
+  --strong: #0f1f55; --on-strong: #f4f0e6; --muted-strong: #a9b4d8;
+  --hero-bg: #1d3480; --on-hero: #f4f0e6; --hero-rule: rgba(217, 184, 100, .45); --hero-number: #d9b864;
+  --unlit: #34489a; --unlit-strong: #233a85;
+  --risk-high: #ffb04a; --risk-mid: #ece0bd; --risk-mid-strong: #ece0bd; --risk-low: #96a3d0; --risk-low-strong: #96a3d0;
+  --danger: #ffb04a;
+  --font: "Jost", system-ui, sans-serif; --display: "Cormorant Garamond", Georgia, serif;
+  --display-weight: 600; --display-tracking: -.01em; --hero-size: 84px;
+}
+
+/* 2c. Ivory, Forest & Gold: light ivory pages, deep forest-green panels, gold accents */
+[data-theme="ivory"] {
+  --bg: #f8f5ee; --text: #1f3a30; --muted: #6d7a70; --line: #e4ddcd; --tile: #efe9db;
+  --accent: #a9842f; --accent-dark: #8c6b20; --on-accent: #ffffff;
+  --strong: #1f3a30; --on-strong: #f8f5ee; --muted-strong: #b6c4b9;
+  --hero-bg: #1f3a30; --on-hero: #f8f5ee; --hero-rule: rgba(212, 175, 90, .5); --hero-number: #d4af5a;
+  --unlit: #ddd5c2; --unlit-strong: #2f4f43;
+  --risk-high: #d9822b; --risk-mid: #1f3a30; --risk-mid-strong: #e9dcb4; --risk-low: #a9b3a8; --risk-low-strong: #8fa597;
+  --danger: #c0661c;
+  --font: "Jost", system-ui, sans-serif; --display: "Cormorant Garamond", Georgia, serif;
+  --display-weight: 600; --display-tracking: -.01em; --hero-size: 84px;
+}
