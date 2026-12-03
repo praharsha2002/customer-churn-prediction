@@ -1,0 +1,10 @@
+{
+  "rank_by": "expected_profit",
+  "expected_profit_formula": "churn_score * save_rate * monthly_charges * months_kept - offer_cost",
+  "offer_cost": 50,
+  "save_rate": 0.3,
+  "months_kept": 12,
+  "monthly_capacity": 500,
+  "contact_if_expected_profit_above": 0,
+  "break_even_save_rate": 0.064
+}
