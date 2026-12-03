@@ -1,0 +1,6 @@
+{
+  "retriever": "keyword",
+  "top_k": 5,
+  "embedding_model": "BAAI/bge-small-en-v1.5",
+  "chosen_because": "hit@5 1.0, MRR 0.728 on 22 golden questions"
+}
