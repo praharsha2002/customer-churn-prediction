@@ -1,0 +1,25 @@
+id,question,expected_answer,source_doc,source_section,type
+Q01,What is the most I can spend on offers for one customer without approval?,"$50 in total in any rolling 12-month period (the offer cap), using catalogue offers only.",RET-001,2,answerable
+Q02,A customer is on a month-to-month contract. What should I offer first?,"OF-01, a $35 bill credit for moving to a 1-year contract. The alternative is OF-02, a $50 credit for a 2-year contract.",RET-001,4,answerable
+Q03,Can I combine the 1-year contract credit with the onboarding care check?,"Yes. OF-01 ($35) plus OF-03 ($10) totals $45, which is within the $50 offer cap.",RET-001,4,answerable
+Q04,Can I give a customer a free router to keep them?,"No. Free phones, routers or other hardware are never allowed.",RET-001,5,answerable
+Q05,Who can get the loyalty discount?,Customers with a monthly bill of $80 or more. It is $10 off the monthly bill for 3 months and costs $30.,RET-001,3,answerable
+Q06,How long do I have to record an offer in the CRM?,"Within 24 hours of the call, with its offer code.",RET-001,6,answerable
+Q07,How many customers are on the monthly call list?,"The top 500 customers ranked by expected profit, because the team can make 500 calls a month. Only customers with expected profit above $0 are included.",RET-002,2,answerable
+Q08,Can I call a customer we contacted 2 months ago?,No. Customers contacted by the retention team in the last 90 days must not be contacted.,RET-002,3,answerable
+Q09,What is the control group and can I call those customers?,10% of the eligible call list is randomly held back each month to measure the real save rate. Agents must never contact control group customers.,RET-002,4,answerable
+Q10,What time can I call customers?,"Between 9 am and 8 pm in the customer's local time, with up to 3 attempts within 7 days.",RET-002,5,answerable
+Q11,Can I tell the customer our model predicted they would leave?,No. Never say the customer was predicted to leave and never mention their churn score.,RET-003,3,answerable
+Q12,The customer asks if we use AI to decide who to call. What do I say?,Answer honestly: ConnectWave uses data analysis to decide which customers to contact first.,RET-003,3,answerable
+Q13,How many offers can I make on one call?,"No more than 2 offers per call, only from the RET-001 catalogue.",RET-003,5,answerable
+Q14,What outcome code do I use if the customer asks not to be called again?,DO_NOT_CALL. They must be removed from all future call lists within 2 business days.,RET-003,7,answerable
+Q15,Who can approve $80 of offers for one customer?,A team supervisor approves totals from $51 to $100.,RET-004,2,answerable
+Q16,The customer says they will complain to the regulator. What should I do?,Escalate to a team supervisor immediately.,RET-004,4,answerable
+Q17,Can a customer's offer depend on their age?,"No. Offers must never depend on gender, age or any other protected characteristic; they are chosen only from risk reasons.",RET-005,2,answerable
+Q18,Can I paste the customer's phone number into the AI assistant?,"No. Do not enter names, phone numbers, addresses or payment details; the customer ID is enough.",RET-005,7,answerable
+Q19,A customer on a one-year contract with 4 months left wants to cancel. What is the fee?,"$10 for each remaining month, up to $100, so $40.",RET-006,4,answerable
+Q20,Can I refuse to cancel until the customer hears all our offers?,"No. Agents must never refuse or delay cancellation. Only one save offer is allowed, then the cancellation must be processed on the same call.",RET-006,3,answerable
+Q21,A customer has high bill and pays by electronic check. What can I offer within the cap?,"OF-07 loyalty discount ($30) and OF-06 autopay credit ($15), a total of $45.",RET-001,4,multi_step
+Q22,"A customer wants $120 of offers and pays $105.90 a month. Can it be approved, and by whom?","Yes, it can be approved by a Customer Success manager ($101 to $200). It is within 10% of the 12-month value ($127.08).",RET-004,3,multi_step
+Q23,Can I offer a customer a free streaming subscription?,The policies do not cover this offer. Do not agree to it on the call; escalate to a team supervisor.,RET-004,4,not_covered
+Q24,What is the company's dress code for agents?,The retention policies do not cover this. The assistant should say it cannot find this in the policies.,NONE,NONE,not_covered
