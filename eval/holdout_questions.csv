@@ -1,0 +1,9 @@
+id,question,expected_answer,source_doc,source_section,type
+H01,Is there a limit on how much I can give one customer in offers this year?,"Yes: $50 in total in any rolling 12-month period (the offer cap), catalogue offers only.",RET-001,2,answerable
+H02,What can I offer someone who doesn't have online security?,OF-05: 3 months of free online security (cost $15). Alternative OF-04.,RET-001,4,answerable
+H03,Can I leave a voicemail describing the discount?,"No. One voicemail is allowed, but it must not mention offers or discounts, only 'checking in on your service'.",RET-002,5,answerable
+H04,A customer on a two-year contract with 10 months left wants to cancel. What is the fee?,"$15 for each remaining month, up to $200, so $150.",RET-006,4,multi_step
+H05,Who needs to approve a $150 bundle of offers?,A Customer Success manager ($101 to $200).,RET-004,2,answerable
+H06,How often is the churn model checked for fairness?,"At least once a quarter, by the analytics team.",RET-005,3,answerable
+H07,Can I offer a customer a free movie channel for a month?,Not covered: it isn't in the offer catalogue. Don't agree to it; check with a team supervisor.,RET-001,5,not_covered
+H08,What is the company's parental leave policy?,Not covered by the retention policies; the assistant should say it can't find this.,NONE,NONE,not_covered
