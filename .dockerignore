@@ -1,0 +1,17 @@
+# Never put secrets in an image
+.env
+
+# Not needed to run the app
+.git
+.github
+.vscode
+.ipynb_checkpoints
+__pycache__
+*.pyc
+notebooks
+tests
+eval
+scripts
+data/raw
+reports/figures
+*.zip

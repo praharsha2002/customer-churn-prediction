@@ -1,0 +1,37 @@
+# Runs automatically on GitHub every time you push.
+# 1) installs the app's libraries, 2) rebuilds the clean data, 3) runs all tests,
+# 4) checks the Docker image builds. A green tick on GitHub = everything passed.
+name: Tests
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    env:
+      KMP_DUPLICATE_LIB_OK: "TRUE"
+      OMP_NUM_THREADS: "1"
+    steps:
+      - name: Get the code
+        uses: actions/checkout@v4
+
+      - name: Set up Python 3.11
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+          cache: pip
+          cache-dependency-path: requirements-app.txt
+
+      - name: Install libraries
+        run: pip install -r requirements-app.txt
+
+      - name: Rebuild the clean data (it isn't stored on GitHub)
+        run: python src/clean_data.py
+
+      - name: Run the tests (Claude is faked, so no API key and no cost)
+        run: pytest
+
+      - name: Check the Docker image builds
+        run: docker build -t retention-desk .
